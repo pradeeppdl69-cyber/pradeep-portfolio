@@ -588,6 +588,7 @@ html, body {
 .site-main {
   background-color: #ffffff;
   z-index: 1;
+  margin: 0;
 }
 
 /*
